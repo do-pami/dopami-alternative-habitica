@@ -37,6 +37,11 @@ Dopami is currently in private beta and will open to the public on **April 15, 2
 
 *   **Official Website:** [https://do-pami.com/](https://do-pami.com/)
 *   **Platform:** Available on iOS (TestFlight) and Android (Google Play).
+*   **Sources:** :
+    - [https://do-pami.com/dopami-vs-habitica.html](https://do-pami.com/dopami-vs-habitica.html)
+    - [https://blog.do-pami.com/en/blog/habitica-alternative-dopami-adhd](https://blog.do-pami.com/en/blog/habitica-alternative-dopami-adhd)
+    - [https://medium.com/@wagnerneo03/medium-version-21f161bc804d](https://medium.com/@wagnerneo03/medium-version-21f161bc804d)
+    - [https://x.com/Dopami_app/status/2046252493349228906?s=20](https://x.com/Dopami_app/status/2046252493349228906?s=20)
 
 ---
 *This repository is part of a content cluster dedicated to finding the **best chores app for family** use and improving life with **ADHD**.*
