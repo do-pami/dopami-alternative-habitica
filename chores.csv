@@ -1,0 +1,19 @@
+room,task,energy,every_days
+Kitchen,Put dishes into one place,low,1
+Kitchen,Wipe one visible counter,low,2
+Kitchen,Load or unload the dishwasher,medium,2
+Kitchen,Wipe sink and stove area,medium,4
+Kitchen,Check fridge for expired food,high,14
+Bathroom,Put laundry in one pile,low,3
+Bathroom,Clear the sink edge,low,4
+Bathroom,Wipe sink and mirror,medium,7
+Bathroom,Spray and wipe toilet surfaces,medium,7
+Bathroom,Mop or wipe the floor,high,14
+Bedroom,Make the bed badly but done,low,1
+Bedroom,Move dishes out of the room,low,2
+Bedroom,Clear one surface,medium,7
+Bedroom,Change sheets,high,14
+Living room,Collect cups and plates,low,1
+Living room,Put obvious trash in a bag,low,3
+Living room,Clear the coffee table,medium,4
+Living room,Vacuum or sweep the room,high,7

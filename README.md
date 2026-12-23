@@ -1,49 +1,48 @@
+# Habitica for household chores, and DopaHome as an alternative
 
+Habitica turns your life into an RPG. It can run your chores too, if you are willing to build the system first. This repository gives you a ready-made start, then an honest comparison with DopaHome, the chore app we are building.
 
-# Best chores app for family with ADHD: Why Dopami is the ultimate alternative to Habitica
+- [chores.csv](chores.csv): 18 small chores with a room, an energy level and a rhythm
+- [add_chores.py](add_chores.py): adds them to your Habitica account as repeating Dailies
+- Full comparison: [DopaHome vs Habitica](https://www.do-pami.com/dopami-vs-habitica)
 
-If you have **ADHD**, you know that the problem isn't always a lack of motivation—it's the **friction of starting**. While popular tools like Habitica are great for general habit tracking, they often fail when it comes to managing a messy home because they require too much manual setup and don't account for energy levels.
+## Add chores to Habitica
 
-I created **Dopami** as a specialized **chores and allowance app** (and reward system) to solve the specific executive dysfunction hurdles we face daily.
+Preview first. Nothing is sent without `--send`.
 
-## Why Dopami is the best chores app for family members with ADHD
+```sh
+python add_chores.py                              # low-energy chores only
+python add_chores.py --rooms kitchen --energy low medium
+```
 
-Unlike generic productivity tools, Dopami is built around the "Room-Based" philosophy. Here is how it compares to Habitica for managing household responsibilities:
+To create them, set `HABITICA_USER_ID` and `HABITICA_API_TOKEN` as environment variables, using the values from your Habitica settings, then add `--send`. The token works like a password: it is sent to habitica.com only and never saved. Python 3.9 or later, no dependencies.
 
-| Feature | Habitica | **Dopami** |
-| :--- | :--- | :--- |
-| **Focus** | General habits & RPG | **Household chores & family life** |
-| **Setup** | Manual entry for every task | **Auto-generated missions** by room |
-| **ADHD Friendly** | High "admin" overhead | **Quick-start suggestions** based on energy |
-| **Family Sharing** | Parties/Guilds (Social) | **Shared household visibility** |
-| **Visual Style** | Pixel art | **Dark mode & soft gradients** to reduce fatigue |
+### Tips if you have ADHD
 
-## Key Features for the ADHD Brain
+- **Start with three to five Dailies.** `--rooms kitchen bathroom` gives you four. Missed Dailies cost health points, and a long list turns a bad week into a punishment.
+- **Use "Pause Damage"** in the settings when you need a break.
+- **Edit the rhythm.** The numbers in `chores.csv` are starting points, not standards of cleanliness.
 
-### 1. Stop the "Setup Hell"
-Generic apps assume you can just sit down and plan your life. For an **ADHD** brain, that's a trap. With Dopami, you just select your rooms (Kitchen, Bedroom, etc.) and your equipment, and the **missions are auto-generated** for you.
+## Habitica or DopaHome?
 
-### 2. Filter by Energy and Time
-On low-energy days, even small tasks feel impossible. Dopami lets you filter missions by duration (2 min vs. 20 min) and energy level. It helps you build momentum instead of falling into a shame spiral.
+| | Habitica | DopaHome |
+| --- | --- | --- |
+| Built for | Habits, Dailies and To Do's in general | Household chores, room by room |
+| Setup | You write the tasks, or import them as above | Starts from your rooms |
+| Choosing what to do | You pick from your lists | Suggests one mission for your energy, time and room |
+| Rewards | RPG: avatar, gear, quests | XP, levels and trophies for home progress |
+| Availability | Available now | **Closed beta**, no public download |
 
-### 3. Gamified Chores for the Whole Family
-Every chore becomes an "epic mission." You earn XP, unlock trophies, and level up your profile from "Apprenti" to higher ranks. It turns a boring routine into a satisfying game that actually rewards your brain.
+**Choose Habitica** if you like RPG mechanics, want one place for all your habits, or need something today.
 
-## Direct Comparison
-If you want to see a deep dive into the technical and philosophical differences, check out my full [Dopami vs Habitica comparison guide](https://do-pami.com/dopami-vs-habitica.html).
+**Consider DopaHome** if the problem is mostly the home, shared with family, a partner or roommates, and deciding what to clean next is where you get stuck.
 
-## Join the Beta
-Dopami is currently in private beta and will open to the public on **April 15, 2026**. We are building this for adults, kids, and roommates who need a better way to handle the invisible labor of home maintenance.
+## Status of DopaHome
 
-*   **Official Website:** [https://do-pami.com/](https://do-pami.com/)
-*   **Platform:** Available on iOS (TestFlight) and Android (Google Play).
-*   **Sources:** :
-    - [https://do-pami.com/dopami-vs-habitica.html](https://do-pami.com/dopami-vs-habitica.html)
-    - [https://blog.do-pami.com/en/blog/habitica-alternative-dopami-adhd](https://blog.do-pami.com/en/blog/habitica-alternative-dopami-adhd)
-    - [https://medium.com/@wagnerneo03/medium-version-21f161bc804d](https://medium.com/@wagnerneo03/medium-version-21f161bc804d)
-    - [https://x.com/Dopami_app/status/2046252493349228906?s=20](https://x.com/Dopami_app/status/2046252493349228906?s=20)
+DopaHome is in closed beta and is not on the App Store or Google Play. Testers are picked from a short application on [our free Discord](https://www.do-pami.com/community/). In the meantime, the [room chore generator](https://www.do-pami.com/room-chore-generator) works in your browser without an account.
 
----
-*This repository is part of a content cluster dedicated to finding the **best chores app for family** use and improving life with **ADHD**.*
+## About
 
-***
+Written by the [Dopami](https://www.do-pami.com/) team. We make DopaHome, so we are not neutral. This project is not affiliated with Habitica. If something here is out of date or unfair to Habitica, open an issue.
+
+See also: [Todoist for household chores](https://github.com/do-pami/dopami-alternative-todoist) and [ADHD cleaning checklists](https://github.com/do-pami/adhd-cleaning-checklists).
